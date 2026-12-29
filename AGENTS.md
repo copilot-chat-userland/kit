@@ -16,6 +16,7 @@
 - `token-count.ts`, `context-size.ts`, `pricing.ts`, `credentials.ts`, `remote-snapshot.ts`: picker, estimate, credential, and models.dev helpers.
 - `autocomplete/`: inline suggestion provider, debounce, windowing, FIM cleanup, and the Chat Completions engine.
 - `vscode/`: VS Code API augmentations shipped by the 1.125 host.
+- `docs/`: guides for behavior and workflow every extension shares. Extension docs link here instead of repeating it; keep these pages provider-neutral.
 - Tests are colocated as `**/*.test.ts`; the extensions run them too. `out/` is generated.
 
 ## Commands
