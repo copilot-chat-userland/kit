@@ -5,7 +5,7 @@ Copilot Chat provider extensions.
 
 ## Before opening work
 
-- Use [Discussions](https://github.com/grikomsn/copilot-chat-kit/discussions/categories/q-a) for usage and integration questions.
+- Use [Discussions](https://github.com/copilot-chat-userland/kit/discussions/categories/q-a) for usage and integration questions.
 - Search existing issues before filing a bug or feature request.
 - Report vulnerabilities according to [SECURITY.md](SECURITY.md), not in a public issue.
 - Provider-specific behavior (authentication, model catalogs, pricing tables, usage domains) belongs in the extension that owns it, not here.

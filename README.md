@@ -46,7 +46,7 @@ stay in each extension and configure these modules through options.
 npm ci && npm test                          # in this repository
 
 # adding the kit to an extension
-git submodule add https://github.com/grikomsn/copilot-chat-kit.git src/kit
+git submodule add https://github.com/copilot-chat-userland/kit.git src/kit
 
 # picking up a new kit version in an extension
 git submodule update --remote src/kit && npm test
