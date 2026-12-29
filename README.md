@@ -30,6 +30,17 @@ nothing is published to npm and the extensions keep zero runtime dependencies.
 Provider quirks (auth flows, dialect extensions, cost tables, usage domains)
 stay in each extension and configure these modules through options.
 
+## Guides
+
+Behavior and workflow every extension shares, documented once:
+
+- [Context Window control](docs/context-window.md): picker tiers, history
+  trimming, and the context indicator.
+- [Copilot SDK sessions](docs/copilot-sdk-sessions.md): how the SDK runtime
+  discovers reasoning efforts.
+- [Developing an extension](docs/extension-development.md): the kit submodule
+  and the release workflow.
+
 ## Constraints for kit code
 
 - No runtime `vscode` import outside `autocomplete/provider.ts`; inject VS Code
