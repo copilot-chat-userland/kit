@@ -23,10 +23,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/grikomsn/copilot-chat-kit.git"
+    "url": "https://github.com/copilot-chat-userland/kit.git"
   },
-  "homepage": "https://github.com/grikomsn/copilot-chat-kit#readme",
+  "homepage": "https://github.com/copilot-chat-userland/kit#readme",
   "bugs": {
-    "url": "https://github.com/grikomsn/copilot-chat-kit/issues"
+    "url": "https://github.com/copilot-chat-userland/kit/issues"
   }
 }
